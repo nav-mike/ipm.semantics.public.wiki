@@ -13,3 +13,16 @@ http://dbpedia.org/page/Data_mining
 ### `type is Periodikum`
 
 http://dbpedia.org/page/Data_Mining_and_Knowledge_Discovery
+
+
+
+`
+select distinct * where {
+?concept rdfs:label ?label .
+?concept rdf:type <http://www.w3.org/2002/07/owl#Thing> .
+?concept rdfs:comment ?description .
+FILTER regex(str(?label), "data mining", "i" ) .
+FILTER ( lang(?label) = "ru" ) .
+FILTER ( lang(?description) = "ru" )
+} LIMIT 1
+`
