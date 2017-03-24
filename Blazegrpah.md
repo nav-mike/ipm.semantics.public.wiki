@@ -9,3 +9,8 @@ https://wiki.blazegraph.com/wiki/index.php/REST_API
 1. Использование гео-данных
 1. SPARQL UPDATE - запросы
 1. Поддержка Linked Data
+
+
+***
+
+http://104.236.61.47:9999/blazegraph/#status
