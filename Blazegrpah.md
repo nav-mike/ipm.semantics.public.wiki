@@ -14,3 +14,11 @@ https://wiki.blazegraph.com/wiki/index.php/REST_API
 ***
 
 http://104.236.61.47:9999/blazegraph/#status
+
+
+***
+
+
+### Screen
+
+http://help.ubuntu.ru/wiki/screen
